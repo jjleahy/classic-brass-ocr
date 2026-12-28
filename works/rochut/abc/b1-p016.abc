@@ -1,0 +1,19 @@
+X:1
+T:No. 14
+Q:"Andante" 1/8=72
+M:2/4
+L:1/8
+K:B clef=bass
+!p!(F,3 B,3/4C/4 | D2 B,) z | (D3 {/D}C3/4B,/4 | C2 F,) z | (F,3 C3/4D/4 | E2 F,) z | (E3 {/E}D3/4C/4 |
+D2 B,) z | (B,3 A,3/4G,/4 | A,2 D) z | (B,3 {/B,}A,3/4G,/4 | A,4) | (F,3 B,3/4C/4 | D2 B,) z | (D3 {/D}C3/4B,/4 |
+C2 F,) z | (F,3 C3/4D/4 | E2 F,) z | (F2- F3/4E/4D3/4C/4 | B,2) z2 | (B,3 {/B,}A,3/4^^G,/4 | A,CDC) |
+(B,3 {/B,}A,3/4^G,/4 | A,2 F,) z | (F,2- F,/A,/C/F/ | F2- F/D/B,/G,/ | F,) !>!(A,2 G, | F,) (F3- | F3 {/F}E3/4=D/4 |
+E2 =A,) z | (F3 {/F}E3/4=D/4 | E3) (^E | F4-) | F(=G/F/ =E/=D/C/B,/ | =A,/=D/ A,2 C, | =D,2) z2 |
+(F,3/2=G,/ F,/^A,/C/E/ | =D3/4E/4F3/4D/4 B,) z | (=D2 C3/4B,/4A,3/4B,/4 | C) z =D z | E z =D z | C !>!F2 !>!F- |
+F !>!F2 .F | !p!(F,3 B,3/4C/4 | ^D2 B,) z | (D3 {/D}C3/4B,/4 | CF F,) z | (F,3 C3/4D/4 | E2 F,) z | % bar 3: the sharp before D is printed in parentheses
+(FG- G/F/E/C/ | B,2) z2 | (B,3 {/B,}A,3/4G,/4 | B,2 F,) z | (B,3 {/B,}A,3/4G,/4 | F,4- | !breath!F,/)(G,/F,- F,/A,/C/E/ |
+D/F/B,- !breath!B,/)(D/C/B,/ | A,/C/E,- E,/G,/F,/E,/ | D,/F,/B,,) z (B,3/4C/4 | D/E/D- D3/4E/4D3/4E/4 |
+% -- page b1-p017 --
+D2- !breath!D/)(C/E/C/- | C/B,/D/B,/- B,/A,/C/A,/ | F2) z/ (E/F/G/) | z/ (F/E/D/) z/ (E/D/C/ | B,2) z2 |
+!<(!(F4- | !<)!F B2 D | C F2 A, | B,DF,) z | (F2 ^E/F/G/F/ | F)(B/"_rallent"A/ G/F/E/D/ |
+CA/G/ F/E/G,/A,/ | B,) "^a tempo"z (CF | DB,CF, | B,) z (CF | DB,CF, | B,4-) | B,2 z2 |]

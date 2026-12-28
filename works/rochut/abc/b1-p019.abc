@@ -1,0 +1,17 @@
+X:1
+T:No. 16
+Q:"Allegro" 1/4=120
+M:3/4
+L:1/8
+K:Ab clef=bass
+z2 z !p!(E,=D,E, | C2- CB,A,G, | G,2 F,) z (G,A, | {/C}B,3/2=A,/ B,2 E2 | E2 !breath!C) (E,=D,E, |
+C2- CB,A,G, | G,F,DCB,A, | A,G,EDB,C | A,2) z (A,G,A, | C2- CB,A,F, | =D,) !>!!breath!E,2 (G,B,E |
+=D2- DCB,A, | G,B, E,) (G,A,=A, | C2- CB,A,F, | =D,E,G,B,EG | AF=DB,A,F, | E,2) z (E,=D,E, |
+C2- CB,A,G, | G,2 F,) z (G,A, | {/C}B,=A,B,CD=D | E2 !breath!C) (E,A,B, | C2- CB,A,G, | G,F,DCB,A, |
+A,"_rallent"G,FEDB, | A,2) "^a tempo"z2 (A,B, | CDCFED | CD C2) (B,A, | G,A, G,2 B,2 | {/B,}A,G,/A,/ F,) z (A,B, |
+CDCFED | CAGFED | "_rallent"C=B,_B,A,G,C | F,2) "^a tempo"z2 (=E,F, | G,=E,C,B,A,G, | A,C F,2) (F3/2E/ |
+D3/2C/B,3/2A,/G,3/2F,/ | !fermata!C4) !p!(A,B, | CDCFED | !breath!C)(AGFED | "_rallent"C=B,_B,A,G,C) | !fermata!(F,6 |
+!breath!_F,3) "^a tempo"(E,=D,E, | C2- CB,A,G, | G,2 F,) z (G,A, | B,=A,B,CD=D | F2 E) (E,A,B, | CB,DCB,A, |
+G,F,)(GFDB, | A,G,!fermata!FEDB, | A,2) z !<(!(C=B,C | D2 !<)!.C) (C"_crescendo"=B,C | D2 .C) (E=DE | F2 .E) (E=DE | % ? bar 1: the first notehead is mostly lost in the scan; read as G
+F2 .E) !f!(C_DE | G2- G"_diminuendo - - -"FED | F2- F)(EDC | E2- EDCB,) | !p!(FE=DEAC | E_DCDFB, |
+DC=B,CEA, | "_rallent"_B,CDEFG | A2) "^a tempo"z !p!(CDF | E2) z (E,CB, | A,2) z (C,D,F, | E,2) z "_rallent."(E,EE, | A,6-) | A,2 z2 z2 |]
