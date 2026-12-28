@@ -446,7 +446,7 @@
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <beam number="1">begin</beam><beam number="2">begin</beam>
       </note>
       <note>
@@ -456,7 +456,7 @@
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <beam number="1">continue</beam><beam number="2">continue</beam>
       </note>
       <note>
@@ -467,7 +467,7 @@
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <beam number="1">continue</beam><beam number="2">continue</beam>
       </note>
       <note>
@@ -477,7 +477,7 @@
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <beam number="1">end</beam><beam number="2">end</beam>
       </note>
       <note>
@@ -624,7 +624,7 @@
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <beam number="1">begin</beam><beam number="2">begin</beam>
       </note>
       <note>
@@ -635,7 +635,7 @@
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <beam number="1">continue</beam><beam number="2">continue</beam>
       </note>
       <note>
@@ -646,7 +646,7 @@
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <beam number="1">continue</beam><beam number="2">continue</beam>
       </note>
       <note>
@@ -657,7 +657,7 @@
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
-        <type>16th</type>
+        <type>32nd</type>
         <beam number="1">end</beam><beam number="2">end</beam>
       </note>
       <note>
@@ -2865,6 +2865,9 @@
         <voice>1</voice>
         <type>32nd</type>
         <beam number="1">continue</beam>
+        <notations>
+          <slur number="1" type="start" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -2877,9 +2880,6 @@
         <type>16th</type>
         <dot />
         <beam number="1">continue</beam>
-        <notations>
-          <slur number="1" type="start" />
-        </notations>
       </note>
       <note>
         <pitch>
