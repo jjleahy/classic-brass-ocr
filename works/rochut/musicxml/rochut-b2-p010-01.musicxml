@@ -57,6 +57,11 @@
         <voice>1</voice>
         <type>eighth</type>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <words>dolce</words>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -198,7 +203,7 @@
       </note>
       <note>
         <pitch>
-          <step>A</step>
+          <step>B</step>
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
@@ -230,7 +235,7 @@
       <note>
         <grace />
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>0</alter>
           <octave>3</octave>
         </pitch>
@@ -242,19 +247,8 @@
       <note>
         <grace />
         <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <voice>1</voice>
-        <type>16th</type>
-        <beam number="1">continue</beam><beam number="2">continue</beam>
-      </note>
-      <note>
-        <grace />
-        <pitch>
           <step>B</step>
-          <alter>0</alter>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
@@ -275,7 +269,7 @@
       <note>
         <pitch>
           <step>B</step>
-          <alter>0</alter>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>15</duration>
@@ -888,9 +882,6 @@
         <type>16th</type>
         <accidental>natural</accidental>
         <beam number="1">begin</beam>
-        <notations>
-          <slur number="2" type="start" />
-        </notations>
       </note>
       <note>
         <pitch>
@@ -916,7 +907,6 @@
         <beam number="1">end</beam>
         <notations>
           <tied type="start" />
-          <slur number="2" type="stop" />
         </notations>
       </note>
       <note>
@@ -932,7 +922,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
-          <slur number="2" type="start" />
+          <slur number="1" type="stop" />
         </notations>
       </note>
       <note>
@@ -944,6 +934,9 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">continue</beam>
+        <notations>
+          <slur number="1" type="start" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -990,9 +983,6 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
-        <notations>
-          <slur number="2" type="stop" />
-        </notations>
       </note>
       <note>
         <pitch>
@@ -1210,7 +1200,7 @@
       <note>
         <grace />
         <pitch>
-          <step>E</step>
+          <step>D</step>
           <alter>0</alter>
           <octave>3</octave>
         </pitch>
@@ -1223,7 +1213,7 @@
         <grace />
         <pitch>
           <step>E</step>
-          <alter>0</alter>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <voice>1</voice>
@@ -1239,9 +1229,6 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
-        <notations>
-          <slur number="1" type="stop" />
-        </notations>
       </note>
       <note>
         <pitch>
@@ -1252,6 +1239,9 @@
         <duration>60</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <rest />
@@ -2468,10 +2458,13 @@
           <octave>4</octave>
         </pitch>
         <duration>60</duration>
+        <tie type="start" />
         <voice>1</voice>
         <type>eighth</type>
         <notations>
+          <tied type="start" />
           <fermata type="upright" />
+          <slur number="1" type="start" />
         </notations>
       </note>
       <direction placement="below">
@@ -2485,11 +2478,12 @@
           <octave>4</octave>
         </pitch>
         <duration>15</duration>
+        <tie type="stop" />
         <voice>1</voice>
         <type>32nd</type>
         <beam number="1">begin</beam>
         <notations>
-          <slur number="1" type="start" />
+          <tied type="stop" />
         </notations>
       </note>
       <note>
@@ -2566,9 +2560,6 @@
         <voice>1</voice>
         <type>32nd</type>
         <beam number="1">end</beam>
-        <notations>
-          <slur number="1" type="stop" />
-        </notations>
       </note>
       <barline location="right">
         <bar-style>light-light</bar-style>
@@ -2603,6 +2594,9 @@
         <duration>240</duration>
         <voice>1</voice>
         <type>half</type>
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <rest />
@@ -2796,6 +2790,7 @@
         <type>half</type>
         <notations>
           <tied type="start" />
+          <slur number="1" type="start" />
         </notations>
       </note>
       <note>
@@ -2810,7 +2805,6 @@
         <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
-          <slur number="1" type="start" />
         </notations>
       </note>
       <note>
@@ -2819,9 +2813,9 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>60</duration>
+        <duration>30</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <beam number="1">continue</beam>
       </note>
       <note>
@@ -2829,10 +2823,10 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>60</duration>
+        <duration>30</duration>
         <voice>1</voice>
-        <type>eighth</type>
-        <beam number="1">continue</beam>
+        <type>16th</type>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -2840,10 +2834,10 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>30</duration>
+        <duration>60</duration>
         <voice>1</voice>
-        <type>16th</type>
-        <beam number="1">continue</beam>
+        <type>eighth</type>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -2851,9 +2845,9 @@
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>30</duration>
+        <duration>60</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>eighth</type>
         <beam number="1">end</beam>
       </note>
     </measure>
@@ -2965,6 +2959,11 @@
           <slur number="1" type="start" />
         </notations>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <words>rallent.</words>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>F</step>
@@ -2973,7 +2972,7 @@
         <duration>30</duration>
         <voice>1</voice>
         <type>16th</type>
-        <beam number="1">continue</beam>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -2984,7 +2983,7 @@
         <duration>60</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">continue</beam>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -2995,7 +2994,7 @@
         <duration>60</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">continue</beam>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -3005,7 +3004,7 @@
         <duration>60</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <beam number="1">continue</beam>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -3143,9 +3142,6 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
-        <notations>
-          <slur number="1" type="stop" />
-        </notations>
       </note>
     </measure>
     <measure number="48">
@@ -3160,6 +3156,9 @@
         <type>quarter</type>
         <dot />
         <dot />
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -3218,9 +3217,6 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
-        <notations>
-          <slur number="1" type="stop" />
-        </notations>
       </note>
     </measure>
     <measure number="49">
@@ -3234,6 +3230,9 @@
         <type>quarter</type>
         <dot />
         <dot />
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -3540,9 +3539,6 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
-        <notations>
-          <slur number="1" type="stop" />
-        </notations>
       </note>
     </measure>
     <measure number="53">
@@ -3567,6 +3563,9 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">end</beam>
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -3592,6 +3591,9 @@
         <duration>30</duration>
         <voice>1</voice>
         <type>16th</type>
+        <notations>
+          <slur number="1" type="start" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -3603,9 +3605,6 @@
         <type>eighth</type>
         <dot />
         <beam number="1">begin</beam>
-        <notations>
-          <slur number="1" type="start" />
-        </notations>
       </note>
       <note>
         <pitch>
@@ -3741,7 +3740,6 @@
         <type>quarter</type>
         <notations>
           <tied type="start" />
-          <slur number="1" type="stop" />
         </notations>
       </note>
       <note>
@@ -3799,6 +3797,9 @@
         <duration>60</duration>
         <voice>1</voice>
         <type>eighth</type>
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <rest />
@@ -3977,8 +3978,12 @@
           <octave>3</octave>
         </pitch>
         <duration>120</duration>
+        <tie type="start" />
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <tied type="start" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -3987,9 +3992,13 @@
           <octave>3</octave>
         </pitch>
         <duration>30</duration>
+        <tie type="stop" />
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">begin</beam>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -4639,6 +4648,9 @@
         <type>eighth</type>
         <accidental>flat</accidental>
         <notations>
+          <articulations>
+            <breath-mark />
+          </articulations>
           <slur number="1" type="stop" />
         </notations>
       </note>
@@ -4665,7 +4677,7 @@
         <duration>30</duration>
         <voice>1</voice>
         <type>16th</type>
-        <beam number="1">continue</beam>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -4677,7 +4689,7 @@
         <voice>1</voice>
         <type>16th</type>
         <accidental>flat</accidental>
-        <beam number="1">continue</beam>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -5050,6 +5062,7 @@
         <voice>1</voice>
         <type>eighth</type>
         <dot />
+        <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
         </notations>
@@ -5064,6 +5077,7 @@
         <voice>1</voice>
         <type>16th</type>
         <accidental>natural</accidental>
+        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -6442,6 +6456,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
+        <notations>
+          <articulations>
+            <tenuto />
+          </articulations>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -6452,6 +6471,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
+        <notations>
+          <articulations>
+            <tenuto />
+          </articulations>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -6463,6 +6487,11 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations>
+          <articulations>
+            <tenuto />
+          </articulations>
+        </notations>
       </note>
     </measure>
     <measure number="87">
@@ -8062,9 +8091,9 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>60</duration>
+        <duration>30</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <beam number="1">begin</beam>
       </note>
       <note>
@@ -8084,10 +8113,14 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>30</duration>
+        <duration>60</duration>
+        <tie type="start" />
         <voice>1</voice>
-        <type>16th</type>
+        <type>eighth</type>
         <beam number="1">end</beam>
+        <notations>
+          <tied type="start" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8096,9 +8129,13 @@
           <octave>4</octave>
         </pitch>
         <duration>30</duration>
+        <tie type="stop" />
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">begin</beam>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8286,9 +8323,9 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>60</duration>
+        <duration>30</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>16th</type>
         <beam number="1">begin</beam>
       </note>
       <note>
@@ -8308,10 +8345,14 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>30</duration>
+        <duration>60</duration>
+        <tie type="start" />
         <voice>1</voice>
-        <type>16th</type>
+        <type>eighth</type>
         <beam number="1">end</beam>
+        <notations>
+          <tied type="start" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8320,9 +8361,13 @@
           <octave>4</octave>
         </pitch>
         <duration>30</duration>
+        <tie type="stop" />
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">begin</beam>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8705,17 +8750,21 @@
       <print new-system="yes" />
       <note>
         <pitch>
-          <step>F</step>
+          <step>E</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>60</duration>
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <slur number="1" type="start" />
+        </notations>
       </note>
       <note>
         <pitch>
-          <step>G</step>
+          <step>F</step>
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
@@ -8724,16 +8773,23 @@
         <type>eighth</type>
         <accidental>flat</accidental>
         <beam number="1">continue</beam>
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>E</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>60</duration>
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">continue</beam>
+        <notations>
+          <slur number="1" type="start" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8745,6 +8801,9 @@
         <voice>1</voice>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8755,6 +8814,9 @@
         <voice>1</voice>
         <type>16th</type>
         <beam number="1">begin</beam>
+        <notations>
+          <slur number="1" type="start" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8845,6 +8907,9 @@
         <voice>1</voice>
         <type>quarter</type>
         <dot />
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <rest />
@@ -8865,6 +8930,7 @@
           <ornaments>
             <trill-mark />
           </ornaments>
+          <slur number="1" type="start" />
         </notations>
       </note>
       <note>
@@ -8900,6 +8966,9 @@
         <duration>240</duration>
         <voice>1</voice>
         <type>half</type>
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8914,6 +8983,7 @@
           <ornaments>
             <trill-mark />
           </ornaments>
+          <slur number="1" type="start" />
         </notations>
       </note>
       <note>
@@ -8943,20 +9013,36 @@
     <measure number="113">
       <direction placement="below">
         <direction-type>
-          <words>&lt; &gt;</words>
+          <wedge type="crescendo" />
         </direction-type>
       </direction>
       <note>
         <pitch>
-          <step>G</step>
+          <step>A</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>480</duration>
+        <tie type="start" />
         <voice>1</voice>
         <type>whole</type>
+        <notations>
+          <tied type="start" />
+          <slur number="1" type="stop" />
+        </notations>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop" />
+        </direction-type>
+      </direction>
     </measure>
     <measure number="114">
+      <direction placement="below">
+        <direction-type>
+          <wedge type="diminuendo" />
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -8964,9 +9050,18 @@
           <octave>4</octave>
         </pitch>
         <duration>240</duration>
+        <tie type="stop" />
         <voice>1</voice>
         <type>half</type>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop" />
+        </direction-type>
+      </direction>
       <note>
         <rest />
         <duration>120</duration>
@@ -8980,7 +9075,7 @@
         <type>quarter</type>
       </note>
       <barline location="right">
-        <bar-style>light-heavy</bar-style>
+        <bar-style>light-light</bar-style>
       </barline>
     </measure>
   </part>
