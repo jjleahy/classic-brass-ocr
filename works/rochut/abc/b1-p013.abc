@@ -1,0 +1,20 @@
+X:1
+T:No. 12
+Q:"Andante sostenuto" 1/4=60
+M:2/4
+L:1/8
+K:Db clef=bass
+!p!(F,2 {/A,}G,/F,/G,/E,/ | B,2 A,) z | (F,2 A,/G,/E,/F,/ | D,2) z2 | (F,2 {/A,}G,/F,/G,/E,/ |
+A, F2 A,3/4G,/4 | F,2 A,/G,/E,/F,/ | D,2) z2 | (E,2 F,{G,F,E,F,}B,3/4A,/4 | A,-A,/4=G,/4_G,/4F,/4 E,) z | % bar 4: a small slur is printed under the four grace notes
+(E,2 _F,{G,F,E,F,}__B,3/4A,/4 | !fermata!E,2- !breath!E,/) "_rall. - -"(=D,/E,/=E,/ | "^a tempo"=F,2 {/A,}G,/F,/G,/E,/ | !breath!A,) (F3/2D/ A,3/4G,/4 | % bar 1: a small slur is printed under the four grace notes
+F,2 A,3/4G,/4E,3/4F,/4 | D,2) z2 | (B,2 F,B,3/4C/4 | D3/2C/ B,) (D3/4E/4 | F2 E3/4D/4{/D}C3/4B,/4 | C2 F,) z |
+% -- page b1-p014 --
+!p!(C2 F,C3/4D/4 | E3/2D/ !breath!C) (C3/4B,/4 | =A,)!>!_G,!>!F,!>!E, | !>!D,(F,3/4D,/4 B,,) z | !f!(B,3 B,,3/4C,/4 | D,3/2C,/ B,,) z |
+(B,7/4=A,/4 {/C}B,3/4A,/4B,3/4C/4 | D3 C3/4D/4 | E) !>!A,2 (B,3/4C/4 | D) !f!!>!!breath!F2 (E3/4D/4 | C/)!fermata!G/!>!E/!>!C/ !>!A,/!>!G,/!>!E,/!>!!fermata!A,/ |
+!pp!(F,2 {/A,}G,/F,/G,/E,/ | B,2 A,) z | (F,2 A,/G,/E,/F,/ | D,2) z2 | (F,2 {/A,}G,/F,/G,/E,/ |
+A,/B,/C/D/ F/D/A,/G,/ | F,2) (A,3/4G,/4E,3/4F,/4 | D,) !p!(D/E/4D/4 .C) (G,/A,/4G,/4 | .F,) (D/E/4D/4 .C) (G,/A,/4G,/4 |
+.F,) (A,/B,/4A,/4 F/G/4F/4 D/E/4D/4 | A,/B,/4A,/4 F,/G,/4F,/4 D,/E,/4D,/4 _C,/D,/4C,/4 | B,,) (D2 C3/4B,/4 | A,3/4D/4 A,-A,3/4)B,/4(A,3/4B,/4 | % ? bar 4: last slur read as starting on the third A; it may start on the B before it, as in the next bar
+A,3/4D/4 A,-A,3/4)(B,/4A,3/4B,/4 | A,) ((3F/D/A,/ G,) ((3E/B,/G,/ | F,) ((3D/A,/F,/ (3E,/B,/A,/ (3E,/B,/A,/ | D,2) (3z/(D,/E,/ (3F,/G,/A,/ |
+B,2 __B,2 | A,2) ((3D/C/B,/ (3A,/G,/F,/ | (3G,/A,/B,/ E,2) ((3G,/F,/E,/ | (3F,/G,/A,/ D,) (3z/(D,/E,/ (3F,/G,/A,/ |
+(3B,/G,/B,/ D) ((3G/F/E/ (3D/C/B,/ | (3A,/F,/G,/ A,) ((3D/C/B,/ (3A,/G,/F,/ | (3G,/A,/B,/ (3E,/F,/G,/ (3C,/D,/E,/ (3A,,/B,,/C,/ |
+D,) !p!((3F,/G,/A,/ G,) !f!((3C/D/E/ | D) !p!((3F,/G,/A,/ !breath!G,) !f!((3C/D/E/ | (3D/D,/F,/ (3A,/D/F/ A) !fermata!(C3/2B,/8C/8 | D) z z2 |] % sic: bar 3 is too long as printed: dotted eighth C and two 64ths (a dotted sixteenth C would fill the bar)

@@ -1,0 +1,22 @@
+X:1
+T:No. 11
+Q:"Allegro moderato" 3/8=126
+M:6/8
+L:1/8
+K:F clef=bass
+(F,A,G, F,A,G, | F,A,B, C3) | (D2 C =B,2 C | A,3 F,2) z | (F,A,G, F,A,G, |
+F,A,B, C3) | (F2 C A,2 F, | C,3-) C,2 z | (C,E,D, C,E,D, | C,E,F, G,3) | (A,2 G, ^F,2 G, | E,3 C,2) z |
+(C,E,D, C,E,D, | C,E,F, G,3) | (C2 B, G,2 A, | F,3- F,2) z | (F,B,C D3 | CFC A,3) | (F,B,C D3 |
+C6) | (C,E,G, B,A,G, | F,A,C FED | CDC B,CB, | A,B,C F,3) | (C,E,G, B,A,G, |
+F,A,C FED | C=B,A, G,A,B, | C3-) C2 z | !p!(D2 G,) (D2 G,) | (E3 C2) z | !mf!(D2 G) (D2 (G) | C6) |
+!f!(D2 G,) (D2 G,) | (E3 C2) z | !f!(DAG FDE | !>(!C6- | C6)!>)! | !p!{/_D}(C2 =B, C2 _D | C2 _B, _A,2 G, |
+F,2 G, _A,2 B, | _E,3 C,2) z | {/_D}(C2 =B, C2 _D | C2 _B, _A,2 G, | !<(!F,2 G, _A,2 B, | !<)!!breath!C6) |
+(_D3- D_ED | "_crescendo"C6) | (_D3- D_ED | C2) z !f!(G3- | GF=E FED | EDC DC=B, |
+C)(ED "_diminuendo e rallent"_B,DC | A,CB, G,B,A,) | "^a tempo"(F,A,G, F,A,G, | F,A,B, C3) | (D2 C =B,2 C | A,3 F,2) z |
+(F,A,G, F,A,G, | F,A,B, C3) | (F2 C A,2 F, | C,6) | {/C}(B,A,B, G,A,B, | CFC A,3) |
+% -- page b1-p013 --
+{/C}(B,A,B, G,A,B, | C2) z (CDC | =B,3 _B,CB, | A,3 DB,G, | CA,F, B,G,E, |
+F,3-) F,2 z | !p!(G,2 C,) (G,2 C,) | (A,3 F,2) z | (G,2 C) (G,2 C) | F,6 | !mf!(G,2 C,) (G,2 C,) | (A,3 F,2) (A, |
+CDC B,G,A, | F,3- F,2) z | {/B,}(A,^G,A, F,3 | {/C}B,A,B, G,3) | (CDC CDC | (C3) A,2) z |
+{/G}(FEF A,3 | {/G}FEF G,3) | (CED CB,G, | F,6) | !<(!(G,A,B, C3- | CDE !<)!F3- |
+!breath!F)!>(!(ED C3- | CDC !>)!!breath!A,3) | !<(!(G,A,B, !<)!C3- | !<(!CDE !<)!F3- | !breath!F)(CA, "_rallent"CB,G, | !>(!F,6-) | F,3- !>)!F,2 z |]

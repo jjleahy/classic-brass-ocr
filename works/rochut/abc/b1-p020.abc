@@ -1,0 +1,24 @@
+X:1
+T:No. 17
+Q:"Allegro" 1/4=120
+M:C
+L:1/8
+K:G clef=bass
+!p!(G,4- G,F,G,C | B,4- B,)(F,G,E | D4- DD,DC | C !>!B,2 A, G,2) z2 | (G,4- G,F,G,C |
+B,4- B,)(F,G,E | D4- DD,B,A, | G,4) z4 | (B,4- B,^A,B,E | ^D3 E F) z (B,2- |
+B,4- B,^A,B,E | !fermata!=D4-) "_rall."!breath!D(EC=A, | !p!"^a tempo"G,4- G,F,G,C | B,4- B,)(F,G,E | D4- DD,B,A, |
+G,4) z2 (G,2- | G,4- G,F,G,E | D4 B,2) !>!(G,2- | G, !>!C2 !>!E2 !>!G2 E | !breath!D4) (^CD | % sic: last bar: only three beats as printed (dotted half D expected); the scan is faded here, so a dot may be lost
+EA, E4 D=C | B,D G,2) z2 (G,F,/E,/ | D, !>!D2 !>!_E2 !>!=E2 F | G4 B,2) (^CD | EA, E4 D=C |
+B,) !>!(D2 !>!G2 FED | ^C !>!E2 !>!A2 GFE | !breath!D4) (EA, E2 | DA, D2 ^CB,A,G, | F,2 D,) z (E,A, E,2 |
+F,A,ED ^CGEC | !breath!D2) (EA, D2 EA, | DFAG FED^C | !breath!=C)(E"_rallent."A,C F,CA,F, | % bar 4: the breath mark is printed as a double comma
+_E,4- !breath!E,)(D,^C,D, | "_a piacere"_E,2 =E,2 =F,2 ^F,2) | !p!"^a tempo"(G,4- G,F,G,C | B,4- B,)(F,G,E | D4- DD,DC |
+C !>!B,2 A, G,2) z2 | (G,4- G,F,G,C | B,4- B,)(F,G,E | D4- DD,B,A, | G,4) z4 |
+% -- page b1-p021 --
+(_B,4- B,A,B,_E | _E !>!D2 E F2) z2 | (_A,4- A,G,A,C | =A,_B,_EB, G,2) z2 | (_B,4- B,A,B,_E |
+_E=F, E4) (DC | _B,4 {/B,}_A,3/2G,/A,3/2B,/ | G,4) z2 (G,3/2_A,/ | _B,4- B,CD_E | =FC F2- F)(_EDC |
+_B,G=F_E (3DCB, (3_A,G,=F, | _E,4) z2 (G,3/2A,/ | _B,4 C3 B,/C/ | D4- D2) (C_B, | A,3/2_B,/ A,3 DCB, |
+A,4) (G,2 F,_E, | D,3/2_E,/ D,3 G,=F,E, | D,) z !fermata!(D2- "_rall."D=ECA,) | "^a tempo"(G,4- G,^F,G,C | B,4- B,)(F,G,E |
+D4- DD,DC | ^A,B,DB, G,2) z2 | (G,4- G,F,G,C | B,4- B,)(F,G,E | DD, E2- (3EDC (3B,{/D}CA, |
+G,4) z4 | (B,6 A,3/2B,/ | {/D}C4-) C(B,A,G, | !<(!F,3/2G,/A,3/2B,/ C3/2!<)!D/E3/2D/ | !>(!D4 !>)!B,2) z2 |
+B, z !>!=F4 (ED | "_dolce."^DE^FE =DCB,A, | G,F,ED B,A,ED | G,2) z2 !<(!(D3 E/F/ |
+G3 B,/E/ D3 A,/!<)!C/ | B,2 G,) z !f!(D3 E/F/ | G3 B,/E/ D3 A,/B,/ | G,8-) | G,2 z2 z4 |]
